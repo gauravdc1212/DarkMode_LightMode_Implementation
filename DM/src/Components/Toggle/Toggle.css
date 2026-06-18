@@ -1,0 +1,49 @@
+.toggle-container {
+  display: flex; 
+  align-items: center;
+  gap: 10px;
+}
+
+.toggle-label {
+  font-size: 14px;
+  color: inherit;
+}
+
+/* Switch Track */
+.toggle-switch {
+  position: relative;
+  width: 50px;
+  height: 24px;
+  border-radius: 999px;
+  background-color: #ccc;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Thumb */
+.toggle-thumb {
+  position: absolute;
+  top: 50%; /* ✅ center vertically */
+  left: 2px;
+  transform: translateY(-50%); /* ✅ perfect center */
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: white;
+  transition: transform 0.3s ease;
+}
+
+/* ON state */
+.toggle-switch.toggled {
+  background-color: #4caf50;
+}
+
+.toggle-switch.toggled .toggle-thumb {
+  transform: translate(26px, -50%); /* ✅ exact move */
+}
+
+/* Disabled */
+.toggle-disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
